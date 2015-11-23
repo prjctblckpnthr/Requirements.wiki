@@ -1,1 +1,1 @@
-Welcome to the Requirements wiki!
+Click on the Pages on the Right side of the page.
